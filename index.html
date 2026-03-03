@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bina's Beauty Lounge</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5cfba;
+            /* Skin Color */
+        }
+
+        header {
+            background: linear-gradient(to right, #ebb5a7, #e8bbaa);
+            padding: 40px;
+            text-align: center;
+            color: #120101;
+
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .section {
+            padding: 40px 20px;
+        }
+
+        <style>body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5cfba;
+        }
+
+        header {
+            background: linear-gradient(to right, #ebb5a7, #e8bbaa);
+            padding: 40px;
+            text-align: center;
+            color: #120101;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .section {
+            padding: 40px 20px;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #6b2e2e;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin: 10px 0;
+            color: #b85c5c;
+        }
+
+        button {
+            background-color: #c97b63;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a95d47;
+        }
+
+        footer {
+            background: #e6b7a9;
+            padding: 20px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* ====== RESPONSIVE FOR MOBILE ====== */
+        @media (max-width: 768px) {
+            header {
+                padding: 25px 15px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            header p {
+                font-size: 14px;
+            }
+
+            .section {
+                padding: 20px 10px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+                /* single column on mobile */
+                gap: 15px;
+            }
+
+            .card img {
+                height: 180px;
+                /* slightly smaller */
+            }
+
+            .price {
+                font-size: 16px;
+            }
+
+            button {
+                padding: 8px 12px;
+                font-size: 14px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Bina's Beauty Lounge</h1>
+        <p>Shop 7 Ground Floor Block #33 Green Plaza G9 Markaz Karachi Company Islamabad</p>
+        <p>📞 03211631992</p>
+
+    </header>
+
+    <!-- DEALS SECTION -->
+
+
+
+
+
+
+    <div class="section">
+        <h2>✨ Special Deals</h2>
+        <div class="cards">
+
+            <!-- Deal Card Example -->
+
+            <div class="card">
+                <img src="https://tse2.explicit.bing.net/th/id/OIP.ebnk_g4mtD1KzoLB1ejtjgHaD3?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 1</h3>
+                <p>Cleaning with Mask<br>Hand Polisher<br>Eye Brows</p>
+                <div class="price">Rs 1000</div>
+                <button onclick="bookNow('Deal 1 Rs 1000')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse2.explicit.bing.net/th/id/OIP.BHXQDSPh8o3tdqGVyi8H0QHaJQ?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 2</h3>
+                <p>Cleansing<br>Full Arm's Wax<br>Eye Brows</p>
+                <div class="price">Rs 1299</div>
+                <button onclick="bookNow('Deal 2 Rs 1299')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse1.explicit.bing.net/th/id/OIP.q0qzbsLwuTgvXKibVHpDsQHaFs?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 3</h3>
+                <p>Manicure<br>Full Face Wax<br>Eye Brows</p>
+                <div class="price">Rs 1500</div>
+                <button onclick="bookNow('Deal 3 Rs 1500')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.gPvwzEufpGidaAT732BLoQHaD2?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 4</h3>
+                <p>Half Arms<br>Half Legs<br>Polisher with Mask</p>
+                <div class="price">Rs 2000</div>
+                <button onclick="bookNow('Deal 4 Rs 2000')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.CdwD3i19ktgJq8aWMGrbJwHaEH?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 5</h3>
+                <p>Fruit Facial<br>Eye Brows<br>Upper Lip<br>Half Arm's Wax</p>
+                <div class="price">Rs 2500</div>
+                <button onclick="bookNow('Deal 5 Rs 2500')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.WQvNr6Wa1tlu9TrkO1XzzQHaFE?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 6</h3>
+                <p>Facial<br>Eye Brows<br>Upper Lip</p>
+                <div class="price">Rs 3500</div>
+                <button onclick="bookNow('Deal 6 Rs 3500')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ClC6mmpAwsma6ZjSAQmWgQHaF7?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 7</h3>
+                <p>Full Arm's Wax<br>Pedicure<br>Eyebrows<br>Skin Polish</p>
+                <div class="price">Rs 3800</div>
+                <button onclick="bookNow('Deal 7 Rs 3800')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.wlXUipyyKWyi6YgDdX1bTAHaE7?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 8</h3>
+                <p>Head Massage<br>Hair Wash<br>Hair Iron</p>
+                <div class="price">Rs 2000</div>
+                <button onclick="bookNow('Deal 8 Rs 2000')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.VYBs3Vgfp0WfkgtoYSJcVwHaE8?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 9</h3>
+                <p>Hair Massage<br>Hair Wash<br>Hair Iron</p>
+                <div class="price">Rs 2500</div>
+                <button onclick="bookNow('Deal 9 Rs 2500')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.eniqUnI9PhCM0ij8fWfB5QHaEq?pid=Api&P=0&h=220" alt="">
+                <h3>Deal 10</h3>
+                <p>Hair Colour<br>Hair Cut<br>Blow Dry (Medium Length)</p>
+                <div class="price">Rs 6500</div>
+                <button onclick="bookNow('Deal 10 Rs 6500')">Book Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- OFFERS SECTION -->
+    <div class="section">
+        <h2>🔥 30% OFF Services</h2>
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://tse3.explicit.bing.net/th/id/OIP.tQBu6G-lm92xE63OPgpvEwAAAA?pid=Api&P=0&h=220">
+                <h3>Keratin Treatment (M)</h3>
+                <div class="price">30% OFF</div>
+                <button onclick="bookNow('Keratin Treatment 30% Off')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse1.explicit.bing.net/th/id/OIP.ln3NfmxVEfYYhgaj-H7ESAHaJ1?pid=Api&P=0&h=220">
+                <h3>Lowlights (M)</h3>
+                <div class="price">30% OFF</div>
+                <button onclick="bookNow('Lowlights 30% Off')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.kFbEZvuyI90ymEiKh6Zq9AHaF7?pid=Api&P=0&h=220">
+                <h3>Highlights (M)</h3>
+                <div class="price">30% OFF</div>
+                <button onclick="bookNow('Highlights 30% Off')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://4.imimg.com/data4/NL/NC/ANDROID-50682943/product-1000x1000.jpeg">
+                <h3>Rebonding (M)</h3>
+                <div class="price">30% OFF</div>
+                <button onclick="bookNow('Rebonding 30% Off')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.os5TPCsqtanRAdBOQn4QswHaEK?pid=Api&P=0&h=220">
+                <h3>Hair Streaking</h3>
+                <div class="price">30% OFF</div>
+                <button onclick="bookNow('Hair Streaking 30% Off')">Book Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Bina's Beauty Lounge | All Rights Reserved
+    </footer>
+
+    <script>
+        function bookNow(service) {
+            var phone = "923211631992";
+            var message = "Hello, I want to book " + service + " at Bina's Beauty Lounge.";
+            var url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+
+</html>
